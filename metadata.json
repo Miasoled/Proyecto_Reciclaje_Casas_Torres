@@ -1,0 +1,6 @@
+{
+  "name": "Tachos de Reciclaje Interactivos 3D",
+  "description": "Sistema interactivo en 3D de 7 tachos de reciclaje y residuos con tapas vaivén que se abren y cierran.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
